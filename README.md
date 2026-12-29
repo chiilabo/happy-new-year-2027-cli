@@ -6,6 +6,8 @@ A New Year's card for your terminal. 2027 is the Year of the Sheep.
 
 One C file, no libraries, no images. Everything you see is a character.
 
+[Watch it with sound](https://app.chiilabo.jp/happy-new-year-2027-cli/) on the project page.
+
 ## Build and run
 
 Linux and macOS:
@@ -62,7 +64,7 @@ typed command and a soft glow added.
 
 約27秒で終わります。途中で止めるときは Ctrl+C を押してください。画面は横128文字×縦36文字以上がおすすめです。
 
-LINEで送れる動画版は、[ちいラボの記事](https://chiilabo.com/2026-12/line-free-movie-new-year-2027-text-sheep/)からダウンロードできます。
+動画と場面の紹介は、[日本語の紹介ページ](https://app.chiilabo.jp/happy-new-year-2027-cli/jp/)で見られます。LINEで送れる動画版は、[ちいラボの記事](https://chiilabo.com/2026-12/line-free-movie-new-year-2027-text-sheep/)からダウンロードできます。
 
 ## Acknowledgements
 
